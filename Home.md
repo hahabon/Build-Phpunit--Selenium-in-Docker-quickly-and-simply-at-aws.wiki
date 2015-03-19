@@ -31,7 +31,7 @@ ps aux  |grep 4444
 
 yum install php-phpunit-PHPUnit-Selenium
 
-download [https://github.com/hahabon/Build-Phpunit--Selenium-in-Docker-quickly-and-simply-at-aws/blob/master/webtest.php](webtest.php)
+download [webtest.php](https://github.com/hahabon/Build-Phpunit--Selenium-in-Docker-quickly-and-simply-at-aws/blob/master/webtest.php)
 
 phpunit webtest.php
 
@@ -42,4 +42,10 @@ you can use vnc client to host:5999 , see the firefox and chrome situations.
 
 
 
+ref :
+[PHPUnit and Selenium](https://phpunit.de/manual/current/en/selenium.html#selenium.seleniumtestcase.examples.WebTest3.php)
+
+[docker-selenium-firefox-chrome-beta](https://registry.hub.docker.com/u/vvoyer/docker-selenium-firefox-chrome/)
+
+[vvoyer/docker-selenium-firefox-chrome tutorial](https://registry.hub.docker.com/u/vvoyer/docker-selenium-firefox-chrome/dockerfile/)
 
